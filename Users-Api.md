@@ -13,9 +13,11 @@ Parameters
 }
 ```
 ***Response***
+```
 { 
   status: 'success'
   data: {
     email: ab@cd.com
   }
 }
+```
