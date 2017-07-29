@@ -1,5 +1,5 @@
 **Create User**
-
+_________________________________________
 ***Request***
 
 Endpoint `/users`
