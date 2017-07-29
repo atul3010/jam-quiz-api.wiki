@@ -3,7 +3,9 @@ _________________________________________
 ***Request***
 
 Endpoint `/users`
+
 Method `POST`
+
 Parameters
 ```
 {
