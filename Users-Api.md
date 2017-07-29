@@ -1,6 +1,7 @@
-Create User
+**Create User**
 
 ***Request***
+
 Endpoint `/users`
 Method `POST`
 Parameters
